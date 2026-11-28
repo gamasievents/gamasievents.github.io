@@ -154,3 +154,33 @@
 
   document.addEventListener("DOMContentLoaded", init);
 })();
+
+
+// gamasiContactTracking: misura i clic su WhatsApp e Chiama in tutto il sito (solo con consenso marketing)
+(() => {
+  const KEY = "gamasi_cookie_consent_v1";
+  const WA_LABEL = "AW-17488590142/wkhGCLKGisEdEL7qmpNB";
+  function hasMarketing() {
+    try {
+      const c = JSON.parse(window.localStorage.getItem(KEY) || "null");
+      return !!(c && c.preferences && c.preferences.marketing);
+    } catch (e) {
+      return false;
+    }
+  }
+  function gtag() {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push(arguments);
+  }
+  document.addEventListener("click", (ev) => {
+    const a = ev.target.closest && ev.target.closest("a[href]");
+    if (!a || !hasMarketing()) return;
+    if (a.closest(".track-wa, .track-call")) return; // la pagina promo misura da sola
+    const href = a.getAttribute("href") || "";
+    const isWa = /wa\.me|api\.whatsapp\.com|whatsapp:/i.test(href);
+    const isTel = /^tel:/i.test(href);
+    if (!isWa && !isTel) return;
+    if (isWa) gtag("event", "conversion", { send_to: WA_LABEL, value: 1.0, currency: "EUR" });
+    if (typeof window.fbq === "function") window.fbq("track", "Contact");
+  }, true);
+})();
