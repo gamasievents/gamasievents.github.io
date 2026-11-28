@@ -5,6 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sala feste a Piano Tavola – Promo tutto incluso 40 invitati | Gamasì Events</title>
 <meta name="description" content="Sala feste privata a Piano Tavola, vicino Belpasso, Misterbianco e Catania. Compleanni, 18 anni, lauree, battesimi. Promo tutto incluso 40 invitati da 820 €. Chiama o scrivi su WhatsApp: 350 133 3251.">
+<script>
+/* Misurazione: Google Ads + Meta, attivati solo dopo il consenso ai cookie di marketing (stesso consenso del sito). */
+(function(){
+  var KEY="gamasi_cookie_consent_v1", AW="AW-17488590142", WA_LABEL="AW-17488590142/wkhGCLKGisEdEL7qmpNB", PIXEL="272589543171780";
+  window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments);};
+  var loaded=false;
+  function getConsent(){try{var c=JSON.parse(localStorage.getItem(KEY)||"null");return c&&c.preferences?c.preferences:null;}catch(e){return null;}}
+  function load(){
+    if(loaded)return; loaded=true;
+    var s=document.createElement("script"); s.async=true; s.src="https://www.googletagmanager.com/gtag/js?id="+AW; document.head.appendChild(s);
+    gtag("js",new Date()); gtag("config",AW);
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+    fbq("init",PIXEL); fbq("track","PageView");
+  }
+  function save(m){try{localStorage.setItem(KEY,JSON.stringify({preferences:{necessary:true,analytics:m,marketing:m},updatedAt:new Date().toISOString()}));}catch(e){} if(m)load(); var b=document.getElementById("ck"); if(b)b.remove();}
+  window.gamasiTrack=function(kind){
+    if(!loaded)return;
+    if(kind==="wa"){gtag("event","conversion",{send_to:WA_LABEL,value:1.0,currency:"EUR"});}
+    if(window.fbq)fbq("track","Contact");
+  };
+  document.addEventListener("DOMContentLoaded",function(){
+    var c=getConsent();
+    if(c){ if(c.marketing)load(); }
+    else{
+      var d=document.createElement("div"); d.id="ck";
+      d.innerHTML='<p>Usiamo cookie tecnici e, con il tuo consenso, cookie di marketing (Google e Meta) per misurare le campagne. <a href="../cookie-policy.html">Cookie Policy</a> · <a href="../privacy-policy.html">Privacy</a></p><div><button type="button" data-v="0">Rifiuta</button><button type="button" data-v="1">Accetta</button></div>';
+      d.addEventListener("click",function(e){var v=e.target.getAttribute("data-v"); if(v!==null)save(v==="1");});
+      document.body.appendChild(d);
+    }
+    document.querySelectorAll(".track-wa").forEach(function(a){a.addEventListener("click",function(){gamasiTrack("wa");});});
+    document.querySelectorAll(".track-call").forEach(function(a){a.addEventListener("click",function(){gamasiTrack("call");});});
+  });
+})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
@@ -49,6 +83,11 @@ ul.inc li span{color:var(--cu);font-size:13px;min-width:22px;padding-top:2px}
 footer{padding:24px 0;font-size:13px;opacity:.7;text-align:center}
 .bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px;background:rgba(244,236,230,.96);border-top:1px solid var(--line);z-index:9}
 .bar .btn{padding:14px 10px;font-size:16px}
+#ck{position:fixed;left:12px;right:12px;bottom:84px;z-index:20;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+#ck a{color:var(--cu)}
+#ck div{display:flex;gap:8px;margin-top:10px}
+#ck button{flex:1;padding:10px;border-radius:8px;border:1px solid var(--wine);background:#fff;color:var(--wine);font:inherit;font-weight:600}
+#ck button[data-v="1"]{background:var(--wine);color:#fff}
 @media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
