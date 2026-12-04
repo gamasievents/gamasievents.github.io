@@ -95,6 +95,8 @@ footer{padding:24px 0;font-size:13px;opacity:.7;text-align:center}
 .cal a.o{background:#e8862a}
 .leg{font-size:14px;margin:6px 0 0}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px}.leg .g{background:#1f8f4e}.leg .o{background:#e8862a}
 .lm small{opacity:.75}
+.av h3{margin:16px 0 0;font-size:18px;text-transform:capitalize}
+.cal a.f{background:#fff;color:#1f8f4e;border:1.5px solid #1f8f4e}
 .bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px;background:rgba(244,236,230,.96);border-top:1px solid var(--line);z-index:9}
 .bar .btn{padding:14px 10px;font-size:16px}
 #ck{position:fixed;left:12px;right:12px;bottom:84px;z-index:20;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
@@ -175,6 +177,37 @@ footer{padding:24px 0;font-size:13px;opacity:.7;text-align:center}
     <li><span>07</span>DJ set</li>
   </ul>
 </section>
+
+<section class="av" id="disponibilita">
+  <div class="kicker">Calendario</div>
+  <h2>Date disponibili</h2>
+  <p>Tocca una data libera e chiedi subito il preventivo su WhatsApp.</p>
+  <div id="months"></div>
+  <small>Le date si aggiornano man mano che vengono prenotate.</small>
+</section>
+<script>
+(function(){
+  // Date OCCUPATE per mese (anno, mese 0-11, giorni)
+  var BUSY=[[2027,0,[12,30]],[2027,1,[]],[2027,2,[6,27]]];
+  var NOMI=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
+  var box=document.getElementById("months"),today=new Date();today.setHours(0,0,0,0);
+  BUSY.forEach(function(m){
+    var Y=m[0],M=m[1],busy=m[2];
+    box.insertAdjacentHTML("beforeend","<h3>"+NOMI[M]+" "+Y+"</h3>");
+    var g=document.createElement("div");g.className="cal";box.appendChild(g);
+    ["L","M","M","G","V","S","D"].forEach(function(d){g.insertAdjacentHTML("beforeend",'<div class="h">'+d+'</div>');});
+    var off=(new Date(Y,M,1).getDay()+6)%7;for(var i=0;i<off;i++)g.insertAdjacentHTML("beforeend","<span></span>");
+    var days=new Date(Y,M+1,0).getDate();
+    for(var d=1;d<=days;d++){
+      if(busy.indexOf(d)<0&&new Date(Y,M,d)>=today){
+        var txt=encodeURIComponent("Ciao Gamasì! Vorrei info sulla promo 40 invitati. Data: "+d+"/"+(M+1)+"/"+Y);
+        g.insertAdjacentHTML("beforeend",'<a class="f track-wa" target="_blank" rel="noopener" href="https://wa.me/393501333251?text='+txt+'">'+d+'</a>');
+      } else g.insertAdjacentHTML("beforeend",'<span class="x">'+d+'</span>');
+    }
+  });
+  box.querySelectorAll(".track-wa").forEach(function(a){a.addEventListener("click",function(){if(window.gamasiTrack)gamasiTrack("wa");});});
+})();
+</script>
 
 <section>
   <h2>Perfetta per ogni traguardo</h2>
