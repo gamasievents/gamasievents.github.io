@@ -42,14 +42,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4ece6;--ink:#231c1a;--cu:#b06a3e;--wine:#3a1f24;--line:#d9cbc1}
+:root{--bg:#fbf5ea;--ink:#3a0e14;--cu:#a8832f;--wine:#7a1420;--line:#e3d2ad}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font-family:Outfit,system-ui,sans-serif;font-weight:300;line-height:1.5;padding-bottom:84px}
 img{display:block;width:100%;height:100%;object-fit:cover}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
-header{display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line)}
+header{background:#7a1420;margin:0 -20px;padding-left:20px!important;padding-right:20px!important;display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line)}
 header img{width:130px;height:auto}
-header a{color:var(--ink);font-weight:600;text-decoration:none;font-size:15px;white-space:nowrap}
+header a{color:#e3c27a;font-weight:600;text-decoration:none;font-size:15px;white-space:nowrap}
 .hero{padding:28px 0 8px}
 .kicker{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--cu)}
 h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(38px,8vw,64px);line-height:1.02;margin:10px 0 12px}
@@ -63,10 +63,10 @@ h1 em{color:var(--cu)}
 .call{background:var(--wine);color:#fff}
 .hero-img{border-radius:14px;overflow:hidden;aspect-ratio:16/9;margin-top:6px}
 section{padding:34px 0;border-bottom:1px solid var(--line)}
-h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;line-height:1.1;margin-bottom:16px}
+h2{color:#7a1420;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;line-height:1.1;margin-bottom:16px}
 .prices{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--wine);color:#f4ece6;border-radius:16px;padding:22px 16px;text-align:center}
 .prices small{letter-spacing:.18em;font-size:12px;text-transform:uppercase;opacity:.8}
-.prices .p{font-family:"Cormorant Garamond",serif;font-size:clamp(40px,10vw,60px);line-height:1.1}
+.prices .p{color:#e3c27a;font-family:"Cormorant Garamond",serif;font-size:clamp(40px,10vw,60px);line-height:1.1}
 .prices + p{font-size:14px;margin-top:10px;opacity:.75}
 ul.inc{list-style:none;margin-top:18px}
 ul.inc li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:14px}
@@ -75,7 +75,7 @@ ul.inc li span{color:var(--cu);font-size:13px;min-width:22px;padding-top:2px}
 .grid div{border-radius:10px;overflow:hidden;aspect-ratio:4/3}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tags span{border:1px solid var(--cu);color:var(--cu);border-radius:20px;padding:6px 14px;font-size:15px}
-.rev{background:#fff8f3;border-radius:12px;padding:16px;margin-bottom:10px}
+.rev{background:#fffaf1;border-radius:12px;padding:16px;margin-bottom:10px}
 .rev p{font-style:italic}
 .rev b{display:block;margin-top:6px;font-size:14px;font-style:normal;color:var(--cu)}
 .where p{margin-bottom:6px}
@@ -83,21 +83,21 @@ ul.inc li span{color:var(--cu);font-size:13px;min-width:22px;padding-top:2px}
 footer{padding:24px 0;font-size:13px;opacity:.7;text-align:center}
 .from{margin:10px 0 0;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:10px;font-size:16px}
 .fast{margin:8px 0 0;font-size:14px;text-align:center;opacity:.85}
-.lm{background:#fff;border:2px solid #1f8f4e;border-radius:16px;padding:18px 16px;margin-top:8px}
-.lm .badge{display:inline-block;background:#1f8f4e;color:#fff;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600}
+.lm{background:#fff;border:2px solid #7a1420;border-radius:16px;padding:18px 16px;margin-top:8px}
+.lm .badge{display:inline-block;background:#7a1420;color:#fff;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600}
 .lm h2{margin:8px 0 2px}
-.lm .lmp{font-size:28px;font-weight:600;color:#1f8f4e;margin:0}
+.lm .lmp{font-size:28px;font-weight:600;color:#7a1420;margin:0}
 .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:12px 0 6px;text-align:center}
 .cal .h{font-size:12px;opacity:.6}
 .cal span,.cal a{display:block;padding:9px 0;border-radius:8px;font-size:15px}
 .cal span.x{color:#bbb;text-decoration:line-through}
-.cal a{background:#1f8f4e;color:#fff;font-weight:600;text-decoration:none}
-.cal a.o{background:#e8862a}
-.leg{font-size:14px;margin:6px 0 0}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px}.leg .g{background:#1f8f4e}.leg .o{background:#e8862a}
+.cal a{background:#7a1420;color:#fff;font-weight:600;text-decoration:none}
+.cal a.o{background:#c9a24d}
+.leg{font-size:14px;margin:6px 0 0}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px}.leg .g{background:#7a1420}.leg .o{background:#c9a24d}
 .lm small{opacity:.75}
 .av h3{margin:16px 0 0;font-size:18px;text-transform:capitalize}
-.cal a.f{background:#fff;color:#1f8f4e;border:1.5px solid #1f8f4e}
-.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px;background:rgba(244,236,230,.96);border-top:1px solid var(--line);z-index:9}
+.cal a.f{background:#fff;color:#7a1420;border:1.5px solid #c9a24d}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px;background:rgba(251,245,234,.96);border-top:1px solid var(--line);z-index:9}
 .bar .btn{padding:14px 10px;font-size:16px}
 #ck{position:fixed;left:12px;right:12px;bottom:84px;z-index:20;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.12)}
 #ck a{color:var(--cu)}
