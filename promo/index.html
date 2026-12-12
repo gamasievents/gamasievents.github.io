@@ -131,9 +131,9 @@ footer{padding:24px 0;font-size:13px;opacity:.7;text-align:center}
 <section class="lm" id="lastminute">
   <span class="badge">🔥 Last minute dicembre</span>
   <h2>Solo affitto sala</h2>
-  <p class="lmp">da 150 €</p>
+  <p class="lmp">150 €</p>
   <p>Date ancora libere a dicembre: tocca il giorno e scrivici su WhatsApp.</p>
-  <p class="leg"><i class="g"></i> 150 € fino al 15/12 &nbsp; <i class="o"></i> 200 € dal 16/12</p>
+  <p class="leg"><i class="g"></i> 150 € per tutte le date libere di dicembre</p>
   <div class="cal" id="cal"></div>
   <small>Le date si aggiornano man mano che vengono prenotate.</small>
 </section>
@@ -149,7 +149,7 @@ footer{padding:24px 0;font-size:13px;opacity:.7;text-align:center}
   for(var d=1;d<=days;d++){
     var dt=new Date(Y,M,d);
     if(FREE.indexOf(d)>-1&&dt>=today){
-      var pr=d<=15?150:200;
+      var pr=150;
       var txt=encodeURIComponent("Ciao Gamasì! Vorrei info sul last minute di dicembre (solo affitto sala "+pr+" €). Data: "+d+"/12/"+Y);
       el.insertAdjacentHTML("beforeend",'<a class="track-wa'+(pr>150?' o':'')+'" target="_blank" rel="noopener" href="https://wa.me/393501333251?text='+txt+'">'+d+'</a>');shown++;
     } else el.insertAdjacentHTML("beforeend",'<span class="x">'+d+'</span>');
@@ -188,7 +188,7 @@ footer{padding:24px 0;font-size:13px;opacity:.7;text-align:center}
 <script>
 (function(){
   // Date OCCUPATE per mese (anno, mese 0-11, giorni)
-  var BUSY=[[2027,0,[4,12,24,30]],[2027,1,[]],[2027,2,[6,27]]];
+  var BUSY=[[2027,0,[4,5,12,24,30]],[2027,1,[]],[2027,2,[6,27]]];
   var NOMI=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
   var box=document.getElementById("months"),today=new Date();today.setHours(0,0,0,0);
   BUSY.forEach(function(m){
