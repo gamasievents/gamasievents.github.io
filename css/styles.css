@@ -667,3 +667,19 @@ textarea {
   background: #187a42;
   color: #fff;
 }
+
+@media (min-width: 641px) {
+  .site-nav {
+    flex-wrap: nowrap;
+    gap: 2px;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .site-nav a {
+    font-size: 1rem;
+    padding: 7px 11px;
+    white-space: nowrap;
+  }
+}
