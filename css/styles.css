@@ -687,3 +687,25 @@ textarea {
 /* Colori testi uniformi: titoli rame, testo marrone caldo */
 body { color: #6b5a50; }
 h1, h2, h3, .hero h1 { color: #c4876a; }
+
+/* ===== Stile "Sala per attivita": Champagne & Blush ===== */
+body { background: #FBF7F2; background-image: none; }
+.site-header { background: rgba(251, 247, 242, 0.95); border-bottom: 1px solid #B9BCC2; }
+.site-nav a.nav-promo, .site-nav a.nav-promo:hover, .site-nav a.nav-promo:focus-visible { background: #b57952; color: #fff; }
+.site-nav a.active, .site-nav a:hover { background: #F2D5C4; border-color: transparent; }
+.hero { background: #EFE3D6; border: none; box-shadow: none; border-radius: 22px; }
+.hero-card { background: #fff; border: 1px solid #B9BCC2; box-shadow: none; border-radius: 20px; }
+.panel { background: #F2D5C4; border: none; box-shadow: none; border-radius: 20px; text-align: center; }
+.panel .btn { margin-left: auto; margin-right: auto; }
+.pico { display: inline-flex; width: 48px; height: 48px; border-radius: 50%; background: #FBF7F2; color: #b57952; align-items: center; justify-content: center; margin-bottom: 8px; }
+.section { background: #fff; border: 1px solid #B9BCC2; box-shadow: none; border-radius: 20px; }
+.instagram { background: #EFE3D6; border: none; border-radius: 20px; }
+.btn { border-radius: 999px; box-shadow: none; }
+.btn-primary { background: #b57952; color: #fff; }
+.btn-primary:hover { background: #a36a45; }
+.btn-secondary { background: #fff; color: #b57952; border-color: #b57952; }
+.btn .bi { display: inline-block; vertical-align: -3px; margin-right: 7px; }
+.gallery-grid img, .map-wrap { border-color: #B9BCC2; border-radius: 16px; box-shadow: none; }
+input, select, textarea { border-color: #B9BCC2; background: #fff; border-radius: 12px; }
+.kicker { color: #b57952; }
+.site-footer { background: #FBF7F2; border-top: 1px solid #B9BCC2; }
