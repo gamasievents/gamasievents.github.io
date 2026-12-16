@@ -12,10 +12,10 @@
 </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lavora con noi | Gamasì Events</title>
+    <title>Lavora con noi: fornitori e professionisti per feste | Gamasì Events</title>
     <meta
       name="description"
-      content="Vuoi lavorare con Gamasì Events, sala feste ed eventi a Piano Tavola (CT)? Invia la tua candidatura."
+      content="Fotografi, animatori, catering, DJ, allestimenti: collabora con Gamasì Events, sala feste a Piano Tavola (CT). Proponi i tuoi servizi."
     />
     <link rel="icon" type="image/jpeg" href="img/logo.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -73,38 +73,55 @@
     <main>
       <section class="hero">
         <div>
-          <span class="kicker">Lavora con noi</span>
-          <h1>Entra nel team Gamasì</h1>
+          <span class="kicker">Lavora con noi · Fornitori e professionisti</span>
+          <h1>Collabora con Gamasì</h1>
           <p>
-            Ti piace il mondo delle feste e degli eventi? Mandaci la tua candidatura: raccontaci chi
-            sei, cosa sai fare e in che ruolo ti piacerebbe lavorare con noi.
+            Sei un fotografo, un animatore, fai catering o offri un servizio utile per una festa?
+            Cerchiamo professionisti della zona con cui collaborare per rendere ogni evento in sala
+            ancora più speciale.
           </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#form-lavora">Invia la candidatura</a>
-            <a class="btn btn-secondary" href="https://wa.me/393501333251?text=Ciao%2C%20vorrei%20candidarmi%20per%20lavorare%20con%20Gamas%C3%AC" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+            <a class="btn btn-primary" href="#form-lavora">Proponi la tua collaborazione</a>
+            <a class="btn btn-secondary" href="https://wa.me/393501333251?text=Ciao%2C%20sono%20un%20fornitore%20e%20vorrei%20collaborare%20con%20Gamas%C3%AC" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
           </div>
         </div>
         <aside class="hero-card">
-          <h3>Come candidarti</h3>
+          <h3>Chi cerchiamo</h3>
           <ul>
-            <li>Compila il modulo qui sotto con i tuoi dati</li>
-            <li>Indica il ruolo che ti interessa e la tua esperienza</li>
-            <li>Se hai un curriculum, puoi inviarcelo anche su WhatsApp</li>
-            <li>Valutiamo ogni candidatura e ti ricontattiamo</li>
+            <li>Fotografi e videomaker</li>
+            <li>Animatori e intrattenimento</li>
+            <li>Catering, pasticceria e torte</li>
+            <li>DJ, musicisti e service audio-luci</li>
+            <li>Allestimenti, palloncini e fiori</li>
+            <li>Ogni altro servizio utile per una festa</li>
           </ul>
         </aside>
       </section>
 
+      <section class="section">
+        <span class="kicker">Come funziona</span>
+        <h2>Proponi i tuoi servizi</h2>
+        <p>
+          Compila il modulo qui sotto con i dati della tua attività e una breve descrizione di cosa
+          offri. Se hai un portfolio, un listino o una pagina Instagram, indicacela o mandacela su
+          WhatsApp. Valutiamo ogni proposta e ti ricontattiamo.
+        </p>
+      </section>
+
       <section id="form-lavora" class="section">
-        <h2>La tua candidatura</h2>
+        <h2>La tua proposta</h2>
         <form id="lavora-form" class="form-grid" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="4301e8ce-a569-43e0-8e91-e8d7462f427e" />
-          <input type="hidden" name="subject" value="Nuova candidatura Lavora con noi - Sito Gamasì" />
-          <input type="hidden" name="from_name" value="Form Lavora con noi Gamasì" />
+          <input type="hidden" name="subject" value="Nuova proposta fornitore - Lavora con noi - Sito Gamasì" />
+          <input type="hidden" name="from_name" value="Form Fornitori Gamasì" />
           <input type="checkbox" name="botcheck" style="display: none" />
           <div>
             <label for="nome-lavora">Nome e cognome *</label>
             <input id="nome-lavora" name="nome" type="text" required />
+          </div>
+          <div>
+            <label for="attivita-lavora">Nome dell'attività</label>
+            <input id="attivita-lavora" name="attivita" type="text" />
           </div>
           <div>
             <label for="telefono-lavora">Telefono *</label>
@@ -115,26 +132,34 @@
             <input id="email-lavora" name="email" type="email" required />
           </div>
           <div>
-            <label for="ruolo-lavora">Ruolo che ti interessa</label>
-            <input id="ruolo-lavora" name="ruolo" type="text" />
+            <label for="categoria-lavora">Di cosa ti occupi</label>
+            <select id="categoria-lavora" name="categoria">
+              <option value="">Scegli una categoria</option>
+              <option>Fotografo / videomaker</option>
+              <option>Animazione e intrattenimento</option>
+              <option>Catering, pasticceria e torte</option>
+              <option>DJ, musica e service audio-luci</option>
+              <option>Allestimenti, palloncini e fiori</option>
+              <option>Altro</option>
+            </select>
           </div>
           <div>
-            <label for="zona-lavora">Dove abiti</label>
+            <label for="zona-lavora">Zona in cui lavori</label>
             <input id="zona-lavora" name="zona" type="text" />
           </div>
-          <div>
-            <label for="disponibilita-lavora">Disponibilità (giorni e orari)</label>
-            <input id="disponibilita-lavora" name="disponibilita" type="text" />
+          <div class="full">
+            <label for="link-lavora">Sito, Instagram o portfolio</label>
+            <input id="link-lavora" name="link" type="text" />
           </div>
           <div class="full">
-            <label for="esperienza-lavora">Raccontaci la tua esperienza</label>
-            <textarea id="esperienza-lavora" name="esperienza"></textarea>
+            <label for="servizi-lavora">Descrivi i tuoi servizi</label>
+            <textarea id="servizi-lavora" name="servizi"></textarea>
           </div>
           <div class="full">
-            <button id="lavora-submit" class="btn btn-primary" type="submit" disabled>Invia la candidatura</button>
+            <button id="lavora-submit" class="btn btn-primary" type="submit" disabled>Invia la proposta</button>
           </div>
         </form>
-        <p class="microcopy">I tuoi dati saranno usati solo per valutare la candidatura. <a href="privacy-policy.html">Privacy Policy</a></p>
+        <p class="microcopy">I tuoi dati saranno usati solo per valutare la collaborazione. <a href="privacy-policy.html">Privacy Policy</a></p>
         <div id="lavora-toast" class="toast" role="status" aria-live="polite"></div>
       </section>
     </main>
@@ -203,7 +228,7 @@
             const result = await response.json();
 
             if (response.ok && result.success) {
-              showToast("Richiesta inviata con successo! Ti ricontatteremo al più presto.", "success");
+              showToast("Proposta inviata! Ti ricontatteremo al più presto.", "success");
               form.reset();
             } else {
               showToast("Invio non riuscito. Riprova tra poco.", "error");
