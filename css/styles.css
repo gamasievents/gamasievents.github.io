@@ -685,5 +685,5 @@ textarea {
 }
 
 /* Colori testi uniformi: titoli rame, testo marrone caldo */
-body { color: #4a3f3a; }
-h1, h2, h3, .hero h1 { color: var(--copper); }
+body { color: #6b5a50; }
+h1, h2, h3, .hero h1 { color: #c4876a; }
