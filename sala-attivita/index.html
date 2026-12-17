@@ -113,7 +113,47 @@ body{color:#6b5a50;font-weight:400}
 h1,h2,h3{font-family:"Lora",Georgia,serif;font-style:normal;color:#b97c5f;font-weight:600}
 h1 em{color:#b57952;font-style:italic}
 .kicker{color:#8f5f43}
+.faq-list{display:grid;gap:10px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 18px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;position:relative;font-weight:600;color:var(--cu)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:22px;line-height:1;color:var(--cu)}
+.faq details[open] summary::after{content:"\2013"}
+.faq details p{margin:0 0 16px}
+.faq details a{color:var(--cu);font-weight:500}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Si può affittare la sala per un corso settimanale?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sì, con la formula fissa settimanale la sala è riservata ogni settimana nello stesso giorno e orario. Per tariffe e disponibilità scrivici su WhatsApp al 350 133 3251."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Si può prenotare la sala per un solo giorno, per una riunione o un saggio?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sì, con l'affitto a giornata puoi prenotarla per riunioni, workshop, formazione, saggi ed esibizioni. Per tariffe e date libere scrivici su WhatsApp al 350 133 3251."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Che caratteristiche ha la sala?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "È ampia e luminosa, con pavimento in parquet, climatizzata, con impianto audio e luci, e si organizza in base all'attività. Per informazioni: WhatsApp 350 133 3251."
+   }
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -175,6 +215,25 @@ h1 em{color:#b57952;font-style:italic}
     <div><img src="img/sala-4.webp" alt="Sala lunga e luminosa con parquet e luci a LED" loading="lazy"></div>
     <div><img src="img/sala-5.webp" alt="Tavoli apparecchiati nella sala con impianto luci" loading="lazy"></div>
     <div><img src="img/sala-6.webp" alt="Sala vista dall'ingresso con pavimento in parquet" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section faq">
+  <span class="kicker">Domande frequenti</span>
+  <h2>Hai qualche dubbio?</h2>
+  <div class="faq-list">
+    <details>
+      <summary>Si può affittare la sala per un corso settimanale?</summary>
+      <p>Sì, con la formula fissa settimanale la sala è riservata ogni settimana nello stesso giorno e orario. Per tariffe e disponibilità scrivici su WhatsApp al <a href="https://wa.me/393501333251" target="_blank" rel="noopener">350 133 3251</a>.</p>
+    </details>
+    <details>
+      <summary>Si può prenotare la sala per un solo giorno, per una riunione o un saggio?</summary>
+      <p>Sì, con l'affitto a giornata puoi prenotarla per riunioni, workshop, formazione, saggi ed esibizioni. Per tariffe e date libere scrivici su WhatsApp al <a href="https://wa.me/393501333251" target="_blank" rel="noopener">350 133 3251</a>.</p>
+    </details>
+    <details>
+      <summary>Che caratteristiche ha la sala?</summary>
+      <p>È ampia e luminosa, con pavimento in parquet, climatizzata, con impianto audio e luci, e si organizza in base all'attività. Per informazioni: WhatsApp <a href="https://wa.me/393501333251" target="_blank" rel="noopener">350 133 3251</a>.</p>
+    </details>
   </div>
 </section>
 
