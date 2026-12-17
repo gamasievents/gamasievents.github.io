@@ -709,3 +709,18 @@ body { background: #FBF7F2; background-image: none; }
 input, select, textarea { border-color: #B9BCC2; background: #fff; border-radius: 12px; }
 .kicker { color: #b57952; }
 .site-footer { background: #FBF7F2; border-top: 1px solid #B9BCC2; }
+
+/* Menu su telefono: tutte le voci visibili, su più righe */
+@media (max-width: 640px) {
+  .nav-wrap { flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .brand img { width: 52px; height: 52px; }
+  .site-nav {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    overflow: visible;
+  }
+  .site-nav a { padding: 5px 11px; font-size: 0.88rem; }
+  .site-header { position: static; }
+}
