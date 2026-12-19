@@ -46,8 +46,7 @@
   });
 })();
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/fonts.css" />
 <style>
 :root{--bg:#FBF7F2;--blush:#F2D5C4;--champ:#EFE3D6;--line:#B9BCC2;--cu:#b57952;--ink:#6b5a50}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -125,6 +124,22 @@ h1 em{color:#b57952;font-style:italic}
 .app-box .ico{width:44px;height:44px;padding:8px;background:var(--bg);border-radius:50%;box-sizing:content-box;margin:0 auto 10px}
 .app-note{margin-top:10px;font-size:15px}
 .app-note a{color:var(--cu);font-weight:500}
+
+/* Menu del sito, uguale alle altre pagine */
+header.site-header{display:block;padding:12px 0;border-bottom:1px solid #B9BCC2}
+.site-header .nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.site-header .brand{display:inline-flex;flex:none}
+.site-header .brand img{width:64px;height:64px;border-radius:50%;object-fit:cover;box-shadow:0 8px 20px rgba(45,30,23,.2)}
+.site-header .site-nav{display:flex;gap:2px;flex-wrap:nowrap;min-width:0;overflow-x:auto;scrollbar-width:none}
+.site-header .site-nav a{white-space:nowrap;padding:7px 11px;border-radius:999px;border:1px solid transparent;color:#6b5a50;text-decoration:none;font-weight:500;font-size:1rem}
+.site-header .site-nav a.active,.site-header .site-nav a:hover{background:#F2D5C4}
+.site-header .site-nav a.nav-promo{background:#b57952;color:#fff}
+@media(max-width:640px){
+ .site-header .nav-wrap{flex-wrap:wrap;justify-content:center;gap:8px}
+ .site-header .brand img{width:52px;height:52px}
+ .site-header .site-nav{width:100%;flex-wrap:wrap;justify-content:center;gap:6px;overflow:visible}
+ .site-header .site-nav a{padding:5px 11px;font-size:.88rem}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -161,9 +176,19 @@ h1 em{color:#b57952;font-style:italic}
 </head>
 <body>
 <div class="wrap">
-<header>
-  <a href="/" aria-label="Torna alla home"><img src="../img/logo.jpg" alt="Logo Gamasì Events"></a>
-  <a href="tel:+393501333251" class="track-call"><svg class="bi" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.5 4-2 1.3a10 10 0 0 0 6.7 6.7L16 14l4 1.5V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.6A1.5 1.5 0 0 1 5 4z"/></svg>350 133 3251</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="../" aria-label="Torna alla home"><img src="../img/logo.jpg" alt="Logo Gamasì Events"></a>
+    <nav class="site-nav" aria-label="Navigazione principale">
+      <a class="nav-promo" href="../promo/">Promo</a>
+      <a href="../compleanni.html">Compleanni</a>
+      <a href="../cerimonie.html">Cerimonie</a>
+      <a href="../feste.html">Feste private</a>
+      <a class="active" href="../sala-attivita/">Sala per attività</a>
+      <a href="../contatti.html">Contatti</a>
+      <a href="../lavora-con-noi.html">Lavora con noi</a>
+    </nav>
+  </div>
 </header>
 
 <div class="hero">
@@ -258,7 +283,7 @@ h1 em{color:#b57952;font-style:italic}
   <p><a class="tel track-call" href="tel:+393501333251"><svg class="bi" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.5 4-2 1.3a10 10 0 0 0 6.7 6.7L16 14l4 1.5V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.6A1.5 1.5 0 0 1 5 4z"/></svg>350 133 3251</a></p>
   <p><svg class="bi" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Via Nazionale 11, Piano Tavola (CT)</p>
   <p style="font-size:14px">Comoda da Belpasso, Misterbianco, Paternò e Catania</p>
-  <div class="map"><iframe title="Mappa Gamasì Events, Via Nazionale 11, Piano Tavola" loading="lazy" src="https://maps.google.com/maps?q=Gamas%C3%AC%20Events%2C%20Via%20Nazionale%2011%2C%20Piano%20Tavola%20CT&z=15&output=embed"></iframe></div>
+  <div class="map"><iframe title="Mappa Gamasì Events, Via Nazionale 11, Piano Tavola" loading="lazy" data-map-src="https://maps.google.com/maps?q=Gamas%C3%AC%20Events%2C%20Via%20Nazionale%2011%2C%20Piano%20Tavola%20CT&z=15&output=embed"></iframe></div>
 </section>
 
 <footer>Gamasì Events · Via Nazionale 11, Piano Tavola (CT) · <a href="../">Sito</a> · <a href="../privacy-policy.html">Privacy</a> · <a href="../cookie-policy.html">Cookie</a></footer>
@@ -268,5 +293,6 @@ h1 em{color:#b57952;font-style:italic}
   <a class="btn wa track-wa" href="https://wa.me/393501333251?text=Ciao%2C%20vorrei%20info%20sulla%20sala%20per%20corsi%2Friunioni%2Fesibizioni" target="_blank" rel="noopener"><svg class="bi" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-3.6A8 8 0 1 1 8.3 19L4 20z"/><path d="M9 9.5c.3 2.4 2.1 4.3 4.6 4.8l1-1.1 1.6.7-.4 1.5c-3.4.2-7-3.4-6.8-6.8l1.5-.4.7 1.6-1.1 1z" stroke-width="1.1"/></svg>Scrivici su WhatsApp</a>
 </div>
 <script src="../js/lightbox.js" defer></script>
+<script src="../js/map-consent.js" defer></script>
 </body>
 </html>
