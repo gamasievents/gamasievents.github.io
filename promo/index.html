@@ -136,6 +136,12 @@ body{background:#FBF7F2}
 .bar{background:rgba(251,247,242,.96)}
 #ck button{border-radius:999px;border-color:#b57952;color:#b57952}
 #ck button[data-v="1"]{background:#b57952;color:#fff}
+.nx{background:#EFE3D6;border-radius:20px;padding:18px 16px;margin-top:8px}
+.nx .badge{display:inline-block;background:#b57952;color:#fff;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600}
+.nx h2{margin:8px 0 4px}
+.nx p{margin:6px 0}
+.nx .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.nx .row a{flex:1;min-width:140px;text-align:center}
 </style>
 </head>
 <body>
@@ -158,6 +164,23 @@ body{background:#FBF7F2}
   <p class="fast">Ti rispondiamo in pochi minuti · Scrivici la data, controlliamo subito se è libera</p>
   <div class="hero-img"><img src="img/sala60.jpg" alt="Sala Gamasì allestita per una festa dei 60 anni"></div>
 </div>
+
+<section class="nx" id="nuovoanno">
+  <span class="badge">Prenota ora · 2027</span>
+  <h2>La tua festa di gennaio o febbraio</h2>
+  <p>Alcune date di gennaio sono già prenotate: blocca adesso la tua, con la stessa promo da 40 invitati tutto incluso.</p>
+  <div class="row">
+    <a class="btn wa track-wa" target="_blank" rel="noopener" href="https://wa.me/393501333251?text=Ciao%20Gamas%C3%AC!%20Vorrei%20prenotare%20una%20festa%20a%20gennaio%2Ffebbraio.%20Data%3A%20">Scrivici su WhatsApp</a>
+    <a class="btn call" href="#disponibilita">Vedi le date libere</a>
+  </div>
+</section>
+<script>
+(function(){try{
+  var B={0:[4,5,12,24,30],1:[]},n=0,t=new Date();t.setHours(0,0,0,0);
+  [0,1].forEach(function(m){var d=new Date(2027,m+1,0).getDate();for(var i=1;i<=d;i++){if(B[m].indexOf(i)<0&&new Date(2027,m,i)>=t)n++;}});
+  var a=document.querySelector("#nuovoanno .track-wa");a.addEventListener("click",function(){if(window.gamasiTrack)gamasiTrack("wa");});
+}catch(e){}})();
+</script>
 
 <section class="lm" id="lastminute">
   <span class="badge">Last minute dicembre</span>
