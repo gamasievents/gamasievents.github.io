@@ -724,3 +724,8 @@ input, select, textarea { border-color: #B9BCC2; background: #fff; border-radius
   .site-nav a { padding: 5px 11px; font-size: 0.88rem; }
   .site-header { position: static; }
 }
+
+/* Icone social (fotocamera = Instagram, fumetto = Facebook) */
+.soc { display: inline-flex; align-items: center; gap: 6px; }
+.soc .soc-ico { flex: none; }
+.site-footer .soc { vertical-align: middle; gap: 4px; }
