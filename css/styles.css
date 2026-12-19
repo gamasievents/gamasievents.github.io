@@ -729,3 +729,6 @@ input, select, textarea { border-color: #B9BCC2; background: #fff; border-radius
 .soc { display: inline-flex; align-items: center; gap: 6px; }
 .soc .soc-ico { flex: none; }
 .site-footer .soc { vertical-align: middle; gap: 4px; }
+.btn.soc { padding: 12px; width: 48px; height: 48px; justify-content: center; }
+.btn.soc .soc-ico { width: 22px; height: 22px; }
+.site-footer .soc .soc-ico { width: 20px; height: 20px; }
