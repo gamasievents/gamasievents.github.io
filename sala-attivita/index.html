@@ -140,6 +140,12 @@ header.site-header{display:block;padding:12px 0;border-bottom:1px solid #B9BCC2}
  .site-header .site-nav{width:100%;flex-wrap:wrap;justify-content:center;gap:6px;overflow:visible}
  .site-header .site-nav a{padding:5px 11px;font-size:.88rem}
 }
+
+/* Galleria: foto intere, non tagliate a quadrato */
+section .grid{display:block;columns:2;column-gap:10px}
+section .grid div{aspect-ratio:auto;break-inside:avoid;margin-bottom:10px}
+section .grid img{height:auto}
+@media(min-width:760px){section .grid{columns:3}}
 </style>
 <script type="application/ld+json">
 {
@@ -249,9 +255,9 @@ header.site-header{display:block;padding:12px 0;border-bottom:1px solid #B9BCC2}
   <h2>Guarda la sala</h2>
   <div class="grid">
     <div><img src="img/sala-1.webp" alt="Ampio spazio libero con parquet e vetrate luminose" loading="lazy"></div>
-    <div><img src="img/sala-2.webp" alt="Sala con tavoli e sedute, climatizzata e luminosa" loading="lazy"></div>
     <div><img src="img/sala-3.webp" alt="Vista della sala con tavoli disposti e illuminazione a LED" loading="lazy"></div>
     <div><img src="img/sala-4.webp" alt="Sala lunga e luminosa con parquet e luci a LED" loading="lazy"></div>
+    <div><img src="img/sala-2.webp" alt="Sala con tavoli e sedute, climatizzata e luminosa" loading="lazy"></div>
     <div><img src="img/sala-5.webp" alt="Tavoli apparecchiati nella sala con impianto luci" loading="lazy"></div>
     <div><img src="img/sala-6.webp" alt="Sala vista dall'ingresso con pavimento in parquet" loading="lazy"></div>
   </div>
