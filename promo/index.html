@@ -211,7 +211,7 @@ header.site-header{display:block;padding:12px 0;border-bottom:1px solid #B9BCC2}
   <span class="badge">Last minute gennaio</span>
   <h2>Solo affitto sala</h2>
   <p class="lmp">150 €</p>
-  <p>Dal 1° al 15 gennaio, dal lunedì al giovedì, l'affitto sala è a 150 €. Tocca il giorno che ti interessa e scrivici su WhatsApp.</p>
+  <p>Per tutto gennaio, dal lunedì al giovedì, l'affitto sala è a 150 €. Tocca il giorno che ti interessa e scrivici su WhatsApp.</p>
   <p class="leg"><i class="g"></i> Last minute 150 € &nbsp; <i class="f"></i> Disponibile (prezzo normale)</p>
   <div class="cal" id="cal"></div>
   <small>Le date si aggiornano man mano che vengono prenotate.</small>
@@ -219,7 +219,7 @@ header.site-header{display:block;padding:12px 0;border-bottom:1px solid #B9BCC2}
 <script>
 (function(){
   var BOOKED=[4,5,12,13,24,30];
-  var Y=2027,M=0,LAST=15,el=document.getElementById("cal");
+  var Y=2027,M=0,LAST=31,el=document.getElementById("cal");
   var today=new Date();today.setHours(0,0,0,0);
   ["L","M","M","G","V","S","D"].forEach(function(d){el.insertAdjacentHTML("beforeend",'<div class="h">'+d+'</div>');});
   var off=(new Date(Y,M,1).getDay()+6)%7;
