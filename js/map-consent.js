@@ -11,7 +11,9 @@
         '<small style="max-width:280px;line-height:1.4">Toccando il pulsante si carica la mappa di Google, che può usare i propri cookie.</small>';
       var wrap = fr.parentNode;
       if (getComputedStyle(wrap).position === "static") wrap.style.position = "relative";
-      if (!wrap.style.minHeight) wrap.style.minHeight = "260px";
+      wrap.style.width = "100%";
+      wrap.style.maxWidth = "100%";
+      if (wrap.getBoundingClientRect().height < 200) wrap.style.minHeight = "260px";
       wrap.appendChild(box);
       box.querySelector("button").addEventListener("click", function () {
         fr.src = fr.getAttribute("data-map-src");
