@@ -129,7 +129,7 @@ body{background:#FBF7F2}
 .lm .lmp{color:#b57952}
 .cal a{background:#b57952}
 .cal a.f{background:#fff;color:#b57952;border:1.5px solid #b57952}
-.leg .g{background:#b57952}
+.leg .g{background:#b57952}.leg .f{background:#fff;border:1.5px solid #b57952}
 .tags span{border-color:#b57952;color:#b57952}
 .rev{background:#EFE3D6;border-radius:16px}
 .bar{background:rgba(251,247,242,.96)}
@@ -211,14 +211,14 @@ header.site-header{display:block;padding:12px 0;border-bottom:1px solid #B9BCC2}
   <span class="badge">Last minute gennaio</span>
   <h2>Solo affitto sala</h2>
   <p class="lmp">150 €</p>
-  <p>Date libere dal 1° al 15 gennaio, dal lunedì al giovedì: tocca il giorno e scrivici su WhatsApp.</p>
-  <p class="leg"><i class="g"></i> 150 € fino al 15 gennaio · escluso venerdì, sabato e domenica</p>
+  <p>Dal 1° al 15 gennaio, dal lunedì al giovedì, l'affitto sala è a 150 €. Tocca il giorno che ti interessa e scrivici su WhatsApp.</p>
+  <p class="leg"><i class="g"></i> Last minute 150 € &nbsp; <i class="f"></i> Disponibile (prezzo normale)</p>
   <div class="cal" id="cal"></div>
   <small>Le date si aggiornano man mano che vengono prenotate.</small>
 </section>
 <script>
 (function(){
-  var BOOKED=[4,5,12,13];
+  var BOOKED=[4,5,12,13,24,30];
   var Y=2027,M=0,LAST=15,el=document.getElementById("cal");
   var today=new Date();today.setHours(0,0,0,0);
   ["L","M","M","G","V","S","D"].forEach(function(d){el.insertAdjacentHTML("beforeend",'<div class="h">'+d+'</div>');});
@@ -228,10 +228,10 @@ header.site-header{display:block;padding:12px 0;border-bottom:1px solid #B9BCC2}
   for(var d=1;d<=days;d++){
     var dt=new Date(Y,M,d);
     var wd=dt.getDay();
-    if(d<=LAST&&wd>=1&&wd<=4&&BOOKED.indexOf(d)<0&&dt>=today){
-      var pr=150;
-      var txt=encodeURIComponent("Ciao Gamasì! Vorrei info sul last minute di gennaio (solo affitto sala "+pr+" €). Data: "+d+"/1/"+Y);
-      el.insertAdjacentHTML("beforeend",'<a class="track-wa'+(pr>150?' o':'')+'" target="_blank" rel="noopener" href="https://wa.me/393501333251?text='+txt+'">'+d+'</a>');shown++;
+    if(BOOKED.indexOf(d)<0&&dt>=today){
+      var lm=d<=LAST&&wd>=1&&wd<=4;
+      var txt=encodeURIComponent(lm?"Ciao Gamasì! Vorrei info sul last minute di gennaio (solo affitto sala 150 €). Data: "+d+"/1/"+Y:"Ciao Gamasì! Vorrei info sulla disponibilità della sala per il "+d+"/1/"+Y);
+      el.insertAdjacentHTML("beforeend",'<a class="track-wa'+(lm?'':' f')+'" target="_blank" rel="noopener" href="https://wa.me/393501333251?text='+txt+'">'+d+'</a>');if(lm)shown++;
     } else el.insertAdjacentHTML("beforeend",'<span class="x">'+d+'</span>');
   }
   if(!shown)document.getElementById("lastminute").style.display="none";
