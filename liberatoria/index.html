@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regolamento e liberatoria affitto sala | Gamasì Events</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../css/fonts.css">
+<style>
+:root{--bg:#FBF7F2;--blush:#F2D5C4;--champ:#EFE3D6;--line:#B9BCC2;--cu:#b57952;--ti:#b97c5f;--ink:#6b5a50}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Lora",Georgia,serif;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px 40px}
+img{max-width:100%}
+h1,h2,h3{color:var(--ti);font-weight:600;line-height:1.2}
+h1{font-size:clamp(28px,7vw,40px);margin:22px 0 6px}
+h2{font-size:20px;margin:0 0 10px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8f5f43}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:16px}
+label.f{display:block;font-size:14px;margin-top:10px}
+.in{display:block;width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin-top:4px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}
+.grid2{display:grid;grid-template-columns:1fr;gap:0 14px}
+@media(min-width:620px){.grid2{grid-template-columns:1fr 1fr}}
+ol{padding-left:20px;margin:6px 0} ol li{margin-bottom:8px}
+.ck{display:flex;gap:10px;align-items:flex-start;margin:10px 0;font-size:14.5px}
+.ck input{margin-top:5px;width:18px;height:18px;accent-color:var(--cu);flex:none}
+canvas{display:block;width:100%;height:170px;border:1.5px dashed var(--cu);border-radius:14px;background:#fff;touch-action:none}
+.lnk{background:none;border:0;color:var(--cu);font:inherit;font-size:14px;padding:6px 0;cursor:pointer;text-decoration:underline}
+.btn{display:block;width:100%;text-align:center;border:0;border-radius:999px;padding:15px;background:var(--cu);color:#fff;font:inherit;font-weight:600;font-size:17px;margin-top:18px;cursor:pointer;text-decoration:none}
+.btn.wa{background:#1f8f4e}
+.err{color:#a32d2d;font-size:14px;margin-top:10px;display:none}
+.ok{display:none;text-align:center}
+.small{font-size:13px;opacity:.85}
+/* Menu del sito, uguale alle altre pagine */
+header.site-header{display:block;padding:12px 0;border-bottom:1px solid #B9BCC2}
+.site-header .nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.site-header .brand{display:inline-flex;flex:none}
+.site-header .brand img{width:64px;height:64px;border-radius:50%;object-fit:cover;box-shadow:0 8px 20px rgba(45,30,23,.2)}
+.site-header .site-nav{display:flex;gap:2px;flex-wrap:nowrap;min-width:0;overflow-x:auto;scrollbar-width:none}
+.site-header .site-nav a{white-space:nowrap;padding:7px 11px;border-radius:999px;border:1px solid transparent;color:#6b5a50;text-decoration:none;font-weight:500;font-size:1rem}
+.site-header .site-nav a.active,.site-header .site-nav a:hover{background:#F2D5C4}
+.site-header .site-nav a.nav-promo{background:#b57952;color:#fff}
+@media(max-width:640px){
+ .site-header .nav-wrap{flex-wrap:wrap;justify-content:center;gap:8px}
+ .site-header .brand img{width:52px;height:52px}
+ .site-header .site-nav{width:100%;flex-wrap:wrap;justify-content:center;gap:6px;overflow:visible}
+ .site-header .site-nav a{padding:5px 11px;font-size:.88rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="../" aria-label="Torna alla home"><img src="../img/logo.jpg" alt="Logo Gamasì Events"></a>
+    <nav class="site-nav" aria-label="Navigazione principale">
+      <a class="nav-promo" href="../promo/">Promo</a>
+      <a href="../compleanni.html">Compleanni</a>
+      <a href="../cerimonie.html">Cerimonie</a>
+      <a href="../feste.html">Feste private</a>
+      <a href="../sala-attivita/">Sala per attività</a>
+      <a href="../contatti.html">Contatti</a>
+      <a href="../lavora-con-noi.html">Lavora con noi</a>
+    </nav>
+  </div>
+</header>
+
+<div id="formView">
+  <div class="kicker">Affitto sala</div>
+  <h1>Regolamento e liberatoria</h1>
+  <p>Da compilare e firmare dal cliente prima dell'evento.</p>
+
+  <form id="lib" novalidate>
+  <div class="card">
+    <h2>I tuoi dati</h2>
+    <div class="grid2">
+      <label class="f">Nome e cognome *<input class="in" id="nome" required autocomplete="name"></label>
+      <label class="f">Codice fiscale *<input class="in" id="cf" required maxlength="16" style="text-transform:uppercase"></label>
+      <label class="f">Telefono *<input class="in" id="tel" type="tel" required autocomplete="tel"></label>
+      <label class="f">E-mail *<input class="in" id="email" type="email" required autocomplete="email"></label>
+      <label class="f">Data dell'affitto *<input class="in" id="data" type="date" required></label>
+      <label class="f">Tipo di evento<input class="in" id="evento"></label>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Le parti</h2>
+    <p style="margin:0"><b>Gamasì Events</b> di Marino Martina, Via Nazionale 11 – 95058 Camporotondo Etneo (CT), P. IVA 06200410873 ("Gamasì Events")<br>e<br><b id="who">[nome e cognome]</b> ("Affittuario").</p>
+  </div>
+
+  <div class="card">
+    <h2>L'Affittuario dichiara di:</h2>
+    <ol><li>Prendere in consegna la sala, gli arredi, l'impianto audio e luci e tutto ciò che si trova all'interno e all'esterno della struttura, in buono stato, e restituirli nelle stesse condizioni al termine dell'affitto.</li><li>Rispondere personalmente di eventuali danni, rotture o ammanchi causati da sé stesso, dagli invitati o dai fornitori da lui incaricati durante il periodo di affitto.</li><li>In caso di danno o ammanco, risarcire Gamasì Events con un importo pari al valore del bene danneggiato o mancante, aumentato del 10%.</li><li>Riconoscere che Gamasì Events non è responsabile di oggetti, attrezzature o beni personali portati in sala dall'Affittuario, dagli invitati o dai fornitori, né di smarrimenti, furti o danni a tali beni.</li><li>Utilizzare la sala nel rispetto delle regole di sicurezza e lasciarla negli orari concordati.</li></ol>
+  </div>
+
+  <div class="card">
+    <h2>Accettazione e firma</h2>
+    <label class="ck"><input type="checkbox" id="c1">Ho letto e accetto il regolamento e le condizioni sopra indicate.</label>
+    <label class="ck"><input type="checkbox" id="c2">Approvo specificamente i punti 2, 3 e 4 (artt. 1341 e 1342 c.c.).</label>
+    <label class="ck"><input type="checkbox" id="c3">Ho letto la <a href="../privacy-policy.html" target="_blank" style="color:var(--cu)">Privacy Policy</a>.</label>
+    <p class="f" style="margin:14px 0 4px">Firma qui con il dito o con il mouse *</p>
+    <canvas id="sig" aria-label="Spazio per la firma"></canvas>
+    <button type="button" class="lnk" id="clr">Cancella firma</button>
+    <div class="err" id="err"></div>
+    <button type="submit" class="btn" id="go">Firma e invia</button>
+    <p class="small">Dopo l'invio scaricherai una copia in PDF da mandarci su WhatsApp.</p>
+  </div>
+  </form>
+</div>
+
+<div class="ok card" id="okView">
+  <h2>Liberatoria firmata ✓</h2>
+  <p>Grazie! La copia in PDF è stata scaricata sul tuo dispositivo. Ora inviacela su WhatsApp, così la conserviamo con la prenotazione.</p>
+  <a class="btn wa" id="waBtn" href="https://wa.me/393501333251" target="_blank" rel="noopener">Inviaci la liberatoria su WhatsApp</a>
+  <button type="button" class="btn" id="again" style="background:#fff;color:var(--cu);border:1px solid var(--cu)">Scarica di nuovo il PDF</button>
+</div>
+</div>
+
+<script src="../js/jspdf.umd.min.js"></script>
+<script>
+(function(){
+var CL=["Prendere in consegna la sala, gli arredi, l'impianto audio e luci e tutto ciò che si trova all'interno e all'esterno della struttura, in buono stato, e restituirli nelle stesse condizioni al termine dell'affitto.", "Rispondere personalmente di eventuali danni, rotture o ammanchi causati da sé stesso, dagli invitati o dai fornitori da lui incaricati durante il periodo di affitto.", "In caso di danno o ammanco, risarcire Gamasì Events con un importo pari al valore del bene danneggiato o mancante, aumentato del 10%.", "Riconoscere che Gamasì Events non è responsabile di oggetti, attrezzature o beni personali portati in sala dall'Affittuario, dagli invitati o dai fornitori, né di smarrimenti, furti o danni a tali beni.", "Utilizzare la sala nel rispetto delle regole di sicurezza e lasciarla negli orari concordati."];
+var $=function(i){return document.getElementById(i)};
+$('nome').addEventListener('input',function(){$('who').textContent=this.value.trim()||'[nome e cognome]';});
+var c=$('sig'),x=c.getContext('2d'),dn=false,signed=false;
+function fit(){var r=c.getBoundingClientRect(),d=window.devicePixelRatio||1;c.width=r.width*d;c.height=r.height*d;x.setTransform(d,0,0,d,0,0);x.lineWidth=2.2;x.lineCap='round';x.lineJoin='round';x.strokeStyle='#2d1e17';signed=false;}
+fit();window.addEventListener('resize',function(){if(!signed)fit();});
+function p(e){var r=c.getBoundingClientRect(),t=e.touches?e.touches[0]:e;return[t.clientX-r.left,t.clientY-r.top];}
+function s(e){dn=true;var q=p(e);x.beginPath();x.moveTo(q[0],q[1]);e.preventDefault();}
+function m(e){if(!dn)return;var q=p(e);x.lineTo(q[0],q[1]);x.stroke();signed=true;e.preventDefault();}
+function u(){dn=false;}
+c.addEventListener('mousedown',s);c.addEventListener('mousemove',m);window.addEventListener('mouseup',u);
+c.addEventListener('touchstart',s,{passive:false});c.addEventListener('touchmove',m,{passive:false});c.addEventListener('touchend',u);
+$('clr').onclick=function(){x.clearRect(0,0,c.width,c.height);signed=false;};
+function v(i){return $(i).value.trim();}
+function err(t){var e=$('err');e.textContent=t;e.style.display=t?'block':'none';}
+var pdfDoc=null,fname='';
+function buildPdf(d){
+  var J=window.jspdf.jsPDF,doc=new J({unit:'mm',format:'a4'}),y=18,L=18,W=174;
+  function t(s,sz,b){doc.setFont('helvetica',b?'bold':'normal');doc.setFontSize(sz||10.5);var ls=doc.splitTextToSize(s,W);ls.forEach(function(l){if(y>280){doc.addPage();y=18;}doc.text(l,L,y);y+=sz?sz*0.5:5.2;});}
+  t('Regolamento e liberatoria per l\'affitto della sala',15,true);y+=2;
+  t('Gamasì Events di Marino Martina, Via Nazionale 11 - 95058 Camporotondo Etneo (CT), P. IVA 06200410873 ("Gamasì Events")');
+  t('e');
+  t(d.nome+', C.F. '+d.cf+', tel. '+d.tel+', e-mail '+d.email+' ("Affittuario").');y+=2;
+  t('Data dell\'affitto: '+d.dataIt+(d.evento?'   -   Evento: '+d.evento:''));y+=3;
+  t('L\'Affittuario dichiara di:',11,true);
+  CL.forEach(function(k,i){t((i+1)+'. '+k);y+=1;});y+=2;
+  t('[X] Ho letto e accetto il regolamento e le condizioni sopra indicate.');
+  t('[X] Approvo specificamente i punti 2, 3 e 4 (artt. 1341 e 1342 c.c.).');
+  t('[X] Ho letto la Privacy Policy.');y+=4;
+  t('Firmato il '+d.quando,10.5);y+=2;
+  if(y>240){doc.addPage();y=18;}
+  doc.text('Firma dell\'Affittuario:',L,y);y+=3;
+  var img=c.toDataURL('image/png'),h=W*0.6*c.height/c.width;
+  doc.addImage(img,'PNG',L,y,W*0.6,h);doc.setDrawColor(185,188,194);doc.line(L,y+h+1,L+W*0.6,y+h+1);
+  return doc;
+}
+$('lib').addEventListener('submit',function(e){
+  e.preventDefault();err('');
+  var d={nome:v('nome'),cf:v('cf').toUpperCase(),tel:v('tel'),email:v('email'),data:v('data'),evento:v('evento')};
+  if(!d.nome||!d.cf||!d.tel||!d.email||!d.data)return err('Compila tutti i campi con l\'asterisco.');
+  if(!/^[A-Z0-9]{16}$/.test(d.cf))return err('Il codice fiscale deve avere 16 caratteri.');
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email))return err('Controlla l\'indirizzo e-mail.');
+  if(!$('c1').checked||!$('c2').checked||!$('c3').checked)return err('Per continuare spunta tutte e tre le caselle.');
+  if(!signed)return err('Firma nel riquadro prima di inviare.');
+  var p=d.data.split('-');d.dataIt=p[2]+'/'+p[1]+'/'+p[0];
+  var now=new Date();d.quando=now.toLocaleDateString('it-IT')+' alle '+now.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'});
+  $('go').disabled=true;$('go').textContent='Invio in corso…';
+  pdfDoc=buildPdf(d);fname='Liberatoria-Gamasi-'+d.nome.replace(/[^A-Za-z0-9]+/g,'-')+'-'+d.data+'.pdf';
+  var body={access_key:'4301e8ce-a569-43e0-8e91-e8d7462f427e',subject:'Liberatoria firmata - '+d.nome+' - '+d.dataIt,from_name:'Liberatoria Gamasì',
+    nome:d.nome,codice_fiscale:d.cf,telefono:d.tel,email:d.email,data_affitto:d.dataIt,tipo_evento:d.evento||'-',
+    accettazioni:'Regolamento: SI | Clausole 2-3-4 (artt. 1341-1342 c.c.): SI | Privacy: SI',firmato_il:d.quando,
+    nota:'La firma grafica è nel PDF che il cliente invia su WhatsApp.'};
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)}).catch(function(){}).finally(function(){
+    pdfDoc.save(fname);
+    $('waBtn').href='https://wa.me/393501333251?text='+encodeURIComponent('Ciao Gamasì, ecco la liberatoria firmata di '+d.nome+' per il '+d.dataIt+' (allego il PDF).');
+    $('formView').style.display='none';$('okView').style.display='block';window.scrollTo(0,0);
+  });
+});
+$('again').onclick=function(){if(pdfDoc)pdfDoc.save(fname);};
+})();
+</script>
+</body>
+</html>
