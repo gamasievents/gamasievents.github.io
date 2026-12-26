@@ -218,7 +218,7 @@ header.site-header{display:block;padding:12px 0;border-bottom:1px solid #B9BCC2}
 </section>
 <script>
 (function(){
-  var BOOKED=[3,4,5,12,13,24,30];
+  var BOOKED=[3,4,5,9,12,13,24,30];
   var Y=2027,M=0,LAST=31,el=document.getElementById("cal");
   var today=new Date();today.setHours(0,0,0,0);
   ["L","M","M","G","V","S","D"].forEach(function(d){el.insertAdjacentHTML("beforeend",'<div class="h">'+d+'</div>');});
@@ -268,7 +268,7 @@ header.site-header{display:block;padding:12px 0;border-bottom:1px solid #B9BCC2}
 <script>
 (function(){
   // Date OCCUPATE per mese (anno, mese 0-11, giorni)
-  var BUSY=[[2027,0,[3,4,5,12,13,24,30]],[2027,1,[]],[2027,2,[6,27]]];
+  var BUSY=[[2027,0,[3,4,5,9,12,13,24,30]],[2027,1,[]],[2027,2,[6,27]]];
   var NOMI=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
   var box=document.getElementById("months"),today=new Date();today.setHours(0,0,0,0);
   BUSY.forEach(function(m){
